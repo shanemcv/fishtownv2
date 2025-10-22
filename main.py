@@ -608,7 +608,7 @@ class GameApp:
         # pack the canvas
         self.canvas.pack(pady=10) 
 
-        def move_slider():
+        def move_slider(): # some comment
             '''continuously move the slider'''
             if not self.running:
                 return # if minigame ended
